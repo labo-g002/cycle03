@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>meca</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261207152943S0DQE7</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261207152943NJA7OA</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.3</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SPA03-203 Fix Ring</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>fr</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>meca</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796653795702</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mxdd9vcf-48a8svp7p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SPA03-203 Fix Ring</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SPA03-203 Fix Ring</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdd9vcf-48a8svp7p</odePageId>
+      <odeBlockId>block-mxdd9vcf-kgpy5rf6i</odeBlockId>
+      <blockName>Presentation</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdd9vcf-48a8svp7p</odePageId>
+          <odeBlockId>block-mxdd9vcf-kgpy5rf6i</odeBlockId>
+          <odeIdeviceId>idevice-mxdd9vcf-ecnk5acfe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Les fixations rapides FIX-RING® sont utilisées par les plombiers et les électriciens pour fixer rapidement et efficacement les gaines et les tubes. Les électriciens utilisent régulièrement le FIX-RING® de diamètre 20. </p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/img0.png" width="370" height="215" alt="sfefed" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Les fixations rapides FIX-RING® sont utilisées par les plombiers et les électriciens pour fixer rapidement et efficacement les gaines et les tubes. Les électriciens utilisent régulièrement le FIX-RING® de diamètre 20. </p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/img0.png\" width=\"370\" height=\"215\" alt=\"sfefed\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxdd9vcf-48a8svp7p</odePageId>
+      <odeBlockId>block-mxdd9vcf-fy91varax</odeBlockId>
+      <blockName>Problématique</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdd9vcf-48a8svp7p</odePageId>
+          <odeBlockId>block-mxdd9vcf-fy91varax</odeBlockId>
+          <odeIdeviceId>idevice-mxdd9vcf-8ij2xnvnx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p> La première version de la fixation rapide FIX-RING® ne résistait pas à l’effort d’arrachement lorsque celle-ci était posée dans du placoplâtre. Pour résoudre ce problème le bureau d’étude a modifié le produit en allongeant la patte de fixation.</p>
+<p><img src="{{context_path}}/content/resources/img0.1.png" width="421" height="360" alt="rtgfr" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p> La première version de la fixation rapide FIX-RING® ne résistait pas à l’effort d’arrachement lorsque celle-ci était posée dans du placoplâtre. Pour résoudre ce problème le bureau d’étude a modifié le produit en allongeant la patte de fixation.</p>\n<p><img src=\"{{context_path}}/content/resources/img0.1.png\" width=\"421\" height=\"360\" alt=\"rtgfr\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdd9vcf-8se2u8nsn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Téléchargements</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Téléchargements</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdd9vcf-8se2u8nsn</odePageId>
+      <odeBlockId>block-mxdd9vcf-vw98fuvl4</odeBlockId>
+      <blockName>File Attachments</blockName>
+      <iconName>assignment</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdd9vcf-8se2u8nsn</odePageId>
+          <odeBlockId>block-mxdd9vcf-vw98fuvl4</odeBlockId>
+          <odeIdeviceId>idevice-mxdd9vcf-j32idxekf</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--file"><a class="fileAttachment-link" href="{{context_path}}/content/resources/CAO03-203.zip" download="CAO03-203.zip"><span class="fileAttachment-text"><span class="fileAttachment-title">CAO03-203.zip</span></span></a></li></ul></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/CAO03-203.zip","filename":"CAO03-203.zip","mimeType":"","size":0,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdd9vcf-423z63sg8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>VOLUMES</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>VOLUMES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdd9vcf-423z63sg8</odePageId>
+      <odeBlockId>block-mxdd9vcf-ng5v8gd60</odeBlockId>
+      <blockName>NOM DES SURFACES ET VOLUMES ELEMENTAIRES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdd9vcf-423z63sg8</odePageId>
+          <odeBlockId>block-mxdd9vcf-ng5v8gd60</odeBlockId>
+          <odeIdeviceId>idevice-mxdd9vcf-i1gf7b9f2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Une pièce mécanique est un solide pouvant être décomposé en surfaces et volumes élémentaires.<br />Un volume élémentaire est délimité par des surfaces enveloppes.</p>
+<p style="text-align: center;"><span style="color: #ff0000;">CLIQUER SUR CHAQUE VOLUME POUR AVOIR LE DETAIL DES SURFACES QUI LE CONSTITUE</span></p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 20%; text-align: center;">
+<p><a title="cylindre" class="exe-dialog-link" rel="lightbox" href="#t94427423-230d-c5b5-3b78-00882c4444eb" id="link94427423-230d-c5b5-3b78-00882c4444eb"><img src="{{context_path}}/content/resources/img0.9.png" width="149" height="132" alt="cyl" /></a></p>
+</td>
+<td style="width: 20%; text-align: center;">
+<p><a title="parallelepipede" class="exe-dialog-link" rel="lightbox" href="#t1281e080-459a-4688-faf3-9430397c01e7" id="link1281e080-459a-4688-faf3-9430397c01e7"><img src="{{context_path}}/content/resources/img1.png" width="123" height="134" alt="para" /></a></p>
+</td>
+<td style="width: 20%; text-align: center;">
+<p><a title="tronc de cone" class="exe-dialog-link" rel="lightbox" href="#tb97a0189-a929-75c4-2c87-56a8717ad094" id="linkb97a0189-a929-75c4-2c87-56a8717ad094"><img src="{{context_path}}/content/resources/img2.png" width="150" height="210" alt="con" /></a></p>
+</td>
+<td style="width: 20%; text-align: center;"><a title="Sphère" class="exe-dialog-link" rel="lightbox" href="#tcafcce5f-eed5-2674-6bc3-2182d007087b" id="linkcafcce5f-eed5-2674-6bc3-2182d007087b"><img src="{{context_path}}/content/resources/img3.png" width="172" height="174" alt="cyl" /></a></td>
+<td style="width: 20%; text-align: center;"><a title="Tore" class="exe-dialog-link" rel="lightbox" href="#t49a3c0b7-a166-07c1-ec5d-6c3f6ebee07e" id="link49a3c0b7-a166-07c1-ec5d-6c3f6ebee07e"><img src="{{context_path}}/content/resources/img4.png" width="124" height="153" alt="tor" /></a></td>
+</tr>
+<tr>
+<td style="width: 20%; text-align: center;">
+<p><strong>Cylindre</strong></p>
+</td>
+<td style="width: 20%; text-align: center;">
+<p><strong>Parallélépipède</strong></p>
+</td>
+<td style="width: 20%; text-align: center;">
+<p><strong>Tronc de cône</strong></p>
+</td>
+<td style="width: 20%; text-align: center;"><strong>Sphère</strong></td>
+<td style="width: 20%; text-align: center;"><strong>Tore</strong></td>
+</tr>
+</tbody>
+</table>
+<div id="t94427423-230d-c5b5-3b78-00882c4444eb" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img5.png" width="1020" height="558" alt="cyl" /></p>
+</div>
+<div id="t1281e080-459a-4688-faf3-9430397c01e7" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img6.png" width="965" height="515" alt="para" /></p>
+</div>
+<div id="tb97a0189-a929-75c4-2c87-56a8717ad094" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img7.png" width="935" height="583" alt="cone" /></p>
+</div>
+<div id="tcafcce5f-eed5-2674-6bc3-2182d007087b" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img8.png" width="1018" height="572" alt="spf" /></p>
+</div>
+<div id="t49a3c0b7-a166-07c1-ec5d-6c3f6ebee07e" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img9.png" width="1030" height="648" alt="tore" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Une pièce mécanique est un solide pouvant être décomposé en surfaces et volumes élémentaires.<br />Un volume élémentaire est délimité par des surfaces enveloppes.</p>\n<p style=\"text-align: center;\"><span style=\"color: #ff0000;\">CLIQUER SUR CHAQUE VOLUME POUR AVOIR LE DETAIL DES SURFACES QUI LE CONSTITUE</span></p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 20%; text-align: center;\">\n<p><a title=\"cylindre\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t94427423-230d-c5b5-3b78-00882c4444eb\" id=\"link94427423-230d-c5b5-3b78-00882c4444eb\"><img src=\"{{context_path}}/content/resources/img0.9.png\" width=\"149\" height=\"132\" alt=\"cyl\" /></a></p>\n</td>\n<td style=\"width: 20%; text-align: center;\">\n<p><a title=\"parallelepipede\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t1281e080-459a-4688-faf3-9430397c01e7\" id=\"link1281e080-459a-4688-faf3-9430397c01e7\"><img src=\"{{context_path}}/content/resources/img1.png\" width=\"123\" height=\"134\" alt=\"para\" /></a></p>\n</td>\n<td style=\"width: 20%; text-align: center;\">\n<p><a title=\"tronc de cone\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#tb97a0189-a929-75c4-2c87-56a8717ad094\" id=\"linkb97a0189-a929-75c4-2c87-56a8717ad094\"><img src=\"{{context_path}}/content/resources/img2.png\" width=\"150\" height=\"210\" alt=\"con\" /></a></p>\n</td>\n<td style=\"width: 20%; text-align: center;\"><a title=\"Sphère\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#tcafcce5f-eed5-2674-6bc3-2182d007087b\" id=\"linkcafcce5f-eed5-2674-6bc3-2182d007087b\"><img src=\"{{context_path}}/content/resources/img3.png\" width=\"172\" height=\"174\" alt=\"cyl\" /></a></td>\n<td style=\"width: 20%; text-align: center;\"><a title=\"Tore\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t49a3c0b7-a166-07c1-ec5d-6c3f6ebee07e\" id=\"link49a3c0b7-a166-07c1-ec5d-6c3f6ebee07e\"><img src=\"{{context_path}}/content/resources/img4.png\" width=\"124\" height=\"153\" alt=\"tor\" /></a></td>\n</tr>\n<tr>\n<td style=\"width: 20%; text-align: center;\">\n<p><strong>Cylindre</strong></p>\n</td>\n<td style=\"width: 20%; text-align: center;\">\n<p><strong>Parallélépipède</strong></p>\n</td>\n<td style=\"width: 20%; text-align: center;\">\n<p><strong>Tronc de cône</strong></p>\n</td>\n<td style=\"width: 20%; text-align: center;\"><strong>Sphère</strong></td>\n<td style=\"width: 20%; text-align: center;\"><strong>Tore</strong></td>\n</tr>\n</tbody>\n</table>\n<div id=\"t94427423-230d-c5b5-3b78-00882c4444eb\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img5.png\" width=\"1020\" height=\"558\" alt=\"cyl\" /></p>\n</div>\n<div id=\"t1281e080-459a-4688-faf3-9430397c01e7\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img6.png\" width=\"965\" height=\"515\" alt=\"para\" /></p>\n</div>\n<div id=\"tb97a0189-a929-75c4-2c87-56a8717ad094\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img7.png\" width=\"935\" height=\"583\" alt=\"cone\" /></p>\n</div>\n<div id=\"tcafcce5f-eed5-2674-6bc3-2182d007087b\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img8.png\" width=\"1018\" height=\"572\" alt=\"spf\" /></p>\n</div>\n<div id=\"t49a3c0b7-a166-07c1-ec5d-6c3f6ebee07e\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img9.png\" width=\"1030\" height=\"648\" alt=\"tore\" /></p>\n</div>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdd9vcf-styxnpfpr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>POSITION DES SURFACES ET VOLUMES ELEMENTAIRES</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>POSITION DES SURFACES ET VOLUMES ELEMENTAIRES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdd9vcf-styxnpfpr</odePageId>
+      <odeBlockId>block-mxdd9vcf-d1tc0qx5u</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdd9vcf-styxnpfpr</odePageId>
+          <odeBlockId>block-mxdd9vcf-d1tc0qx5u</odeBlockId>
+          <odeIdeviceId>idevice-mxdd9vcf-qfry1zy35</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Une position relative est la situation d’une surface ou d’un volume par rapport à un autre, ou de plusieurs surfaces ou volumes entre eux :            <br />Perpendicularité, parallélisme, coaxialité.</p>
+<p><br /><em><strong>Remarque :</strong> Dans le cas des surfaces de révolution (cylindriques, coniques …), la position est celle de l’axe de révolution et non celle de la surface enveloppe.</em></p>
+<p style="text-align: center;"><span style="color: #ff0000;"><em>CLIQUES SUR LES TYPES DE POSITIONS RELATIVES  </em></span></p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 33.3333%; text-align: center;">PERPENDICULARITÉ</td>
+<td style="width: 33.3333%; text-align: center;">PARALLÉLISME</td>
+<td style="width: 33.3333%; text-align: center;">COAXIALITÉ</td>
+</tr>
+<tr>
+<td style="width: 33.3333%; text-align: center;"><a title="perpendiculaire" class="exe-dialog-link" rel="lightbox" href="#t34041c1c-ae45-2edb-0ad2-c3347a6d2b3d" id="link34041c1c-ae45-2edb-0ad2-c3347a6d2b3d"><img src="{{context_path}}/content/resources/img0.10.png" width="116" height="107" alt="per" /></a></td>
+<td style="width: 33.3333%; text-align: center;"><a title="para" class="exe-dialog-link" rel="lightbox" href="#tddf9ee4a-e019-0b67-6213-422768be34f5" id="linkddf9ee4a-e019-0b67-6213-422768be34f5"><img src="{{context_path}}/content/resources/img1.1.png" width="83" height="94" alt="paral" /></a></td>
+<td style="width: 33.3333%; text-align: center;"><a title="caoaxialité" class="exe-dialog-link" rel="lightbox" href="#tdf0a9815-4db8-c93e-ad8f-6da723625d55" id="linkdf0a9815-4db8-c93e-ad8f-6da723625d55"><img src="{{context_path}}/content/resources/img4.1.png" width="116" height="116" alt="coax" /></a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: left;"><em></em></p>
+<div id="t34041c1c-ae45-2edb-0ad2-c3347a6d2b3d" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img2.1.png" width="1046" height="676" alt="perpendi" /></p>
+</div>
+<div id="tddf9ee4a-e019-0b67-6213-422768be34f5" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img3.1.png" width="1047" height="660" alt="parall" /></p>
+</div>
+<div id="tdf0a9815-4db8-c93e-ad8f-6da723625d55" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img5.1.png" width="1002" height="541" alt="coax" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Une position relative est la situation d’une surface ou d’un volume par rapport à un autre, ou de plusieurs surfaces ou volumes entre eux :            <br />Perpendicularité, parallélisme, coaxialité.</p>\n<p><br /><em><strong>Remarque :</strong> Dans le cas des surfaces de révolution (cylindriques, coniques …), la position est celle de l’axe de révolution et non celle de la surface enveloppe.</em></p>\n<p style=\"text-align: center;\"><span style=\"color: #ff0000;\"><em>CLIQUES SUR LES TYPES DE POSITIONS RELATIVES  </em></span></p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 33.3333%; text-align: center;\">PERPENDICULARITÉ</td>\n<td style=\"width: 33.3333%; text-align: center;\">PARALLÉLISME</td>\n<td style=\"width: 33.3333%; text-align: center;\">COAXIALITÉ</td>\n</tr>\n<tr>\n<td style=\"width: 33.3333%; text-align: center;\"><a title=\"perpendiculaire\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t34041c1c-ae45-2edb-0ad2-c3347a6d2b3d\" id=\"link34041c1c-ae45-2edb-0ad2-c3347a6d2b3d\"><img src=\"{{context_path}}/content/resources/img0.10.png\" width=\"116\" height=\"107\" alt=\"per\" /></a></td>\n<td style=\"width: 33.3333%; text-align: center;\"><a title=\"para\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#tddf9ee4a-e019-0b67-6213-422768be34f5\" id=\"linkddf9ee4a-e019-0b67-6213-422768be34f5\"><img src=\"{{context_path}}/content/resources/img1.1.png\" width=\"83\" height=\"94\" alt=\"paral\" /></a></td>\n<td style=\"width: 33.3333%; text-align: center;\"><a title=\"caoaxialité\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#tdf0a9815-4db8-c93e-ad8f-6da723625d55\" id=\"linkdf0a9815-4db8-c93e-ad8f-6da723625d55\"><img src=\"{{context_path}}/content/resources/img4.1.png\" width=\"116\" height=\"116\" alt=\"coax\" /></a></td>\n</tr>\n</tbody>\n</table>\n<p style=\"text-align: left;\"><em></em></p>\n<div id=\"t34041c1c-ae45-2edb-0ad2-c3347a6d2b3d\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img2.1.png\" width=\"1046\" height=\"676\" alt=\"perpendi\" /></p>\n</div>\n<div id=\"tddf9ee4a-e019-0b67-6213-422768be34f5\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img3.1.png\" width=\"1047\" height=\"660\" alt=\"parall\" /></p>\n</div>\n<div id=\"tdf0a9815-4db8-c93e-ad8f-6da723625d55\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img5.1.png\" width=\"1002\" height=\"541\" alt=\"coax\" /></p>\n</div>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
